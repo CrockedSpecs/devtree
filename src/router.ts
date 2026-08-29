@@ -1,4 +1,6 @@
 import { Router } from "express";
+import { createAccount } from "./handlers";
+
 
 const router = Router()
 
@@ -9,10 +11,7 @@ router.get('/us', (req, res) => {
     res.send('holaaa desde Nosotros')
 })
 //auth and register
-router.post('/auth/register', (req, res) => {
-    res.send('holaaa desde register')
-    console.log(req.body)
-})
+router.post('/auth/register', createAccount)
 
 export default router
 
