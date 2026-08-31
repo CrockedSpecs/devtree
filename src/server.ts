@@ -6,10 +6,11 @@ import { connectDB } from './config/db'
 
 const app = express()
 
-connectDB()
+
 
 //leer datos de forms
 app.use(express.json())
 app.use('/', router)
+connectDB()
 
 export default app

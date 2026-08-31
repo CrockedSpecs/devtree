@@ -2,7 +2,7 @@ import mongoose, { Schema } from "mongoose";
 
 
 interface IUser {
-    handler: string
+    handle: string
     name: string
     email: string
     password: string
@@ -13,7 +13,7 @@ const userSchema = new Schema({
         required: true,
         trim: true
     },
-    handler: {
+    handle: {
         type: String,
         required: true,
         trim: true,
