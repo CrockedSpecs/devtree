@@ -34,7 +34,7 @@ export const createAccount = async (req: Request, res: Response) => {
     user.handle = handle
 
     await user.save()
-    res.status(201).send('holaaa desde register')
+    res.status(201).send('Registro creado correctamente')
 }
 
 export const login = async (req: Request, res: Response) => {
